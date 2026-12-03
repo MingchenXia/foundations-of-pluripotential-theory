@@ -1,5 +1,9 @@
 # Session log
 
+## 2026-12-03 — Analytic principalization on relatively compact opens
+
+Revised the principalization statement to use compatible finite blowup histories on one proper endpoint. Updated the log-resolution definition, its use in the weighted-integrability argument, and the source locator for the analytic form of Bierstone–Milman. The controlled-transform equation and theorem labels are retained. [Scoped review](../research/reviews/2026-12-03-a01-principalization-windows.md)
+
 ## 2026-10-03 — Plurisubharmonic functions completed
 
 Completed and activated Q02: the usual definition with adjacent automatic USC proof, canonical positive-Hessian characterization, holomorphic maps and max gluing, nets/envelopes/compactness, two exceptional-set extension criteria, and invariant-exhaustion/product-tube Kiselman minimum. Both complete reads and final visual/build evidence are in `research/reviews/2026-10-03-q02.json` and its Markdown companion. There are 33 verified and 77 planned obligations. The PDF has 117 pages; the whole book remains unfinished. Q04 supplies the full pseudoconvex-tube consequence; A01 supplies analytic dimension and the codimension-two application. The 117-page source archive rebuilt in an empty directory with matching page text using the same TeX/font installation. Next: Q03’s pluripolarity and plurifine foundations, with recursive prerequisites proved rather than imported.
