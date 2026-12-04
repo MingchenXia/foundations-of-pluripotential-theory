@@ -1018,3 +1018,5 @@ At the author's request, arrows representing weak convergence now use $\righthar
 ## 4 December 2026 — Lean formalization link
 
 Updated the final acknowledgement paragraph to link to `MingchenXia/FPT-lean`. The 951-page PDF passed the build and link check on printed page x. See [the scoped review](../research/reviews/2026-12-04-lean-formalization-link.md).
+
+Shortened the final paragraph to the repository link sentence at the author's request and rechecked the PDF.
