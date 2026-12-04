@@ -1014,3 +1014,7 @@ At the author's request, removed the word "collar" from the book (Chapters 9, 15
 ## 24 November 2026 — weak-convergence arrows and dd^c
 
 At the author's request, arrows representing weak convergence now use $\rightharpoonup$ throughout (notation introduced in the Conventions, Chapter 1 and Chapter 7; about 120 arrows replaced and independently checked). The empty identity "dd^c = dd^c" in Section 9.2, Chapter 17 and the definition of $\mathrm d^{\mathrm c}$ was rewritten. Integrity and audit pass; 949 pages, no unresolved references, no overfull boxes. See `research/reviews/2026-11-24-weak-convergence-arrows.md`.
+
+## 4 December 2026 — Lean formalization link
+
+Updated the final acknowledgement paragraph to link to `MingchenXia/FPT-lean`. The 951-page PDF passed the build and link check on printed page x. See [the scoped review](../research/reviews/2026-12-04-lean-formalization-link.md).
